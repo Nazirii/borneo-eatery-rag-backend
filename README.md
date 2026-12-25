@@ -15,14 +15,36 @@ Restaurant ordering API with an AI assistant that finds dishes by meaning and ma
 ## How a chat message is handled
 
 ```mermaid
-flowchart LR
-  Q[Customer message] --> E[Gemini embedding]
-  E --> S[pgvector cosine search on menu]
-  S --> P[Prompt with matching dishes and history]
-  P --> L[Gemini chat]
-  L -->|function call| F[Cart and order actions] --> L
-  L --> R[Reply]
+sequenceDiagram
+  autonumber
+  actor C as Customer
+  participant A as Laravel API
+  participant D as PostgreSQL + pgvector
+  participant G as Gemini
+
+  C->>A: message and chat history
+  rect rgba(128, 128, 128, 0.12)
+    Note over A,G: Retrieval: find dishes by meaning
+    A->>G: embed the message
+    G-->>A: vector
+    A->>D: cosine similarity search
+    D-->>A: closest dishes
+  end
+  A->>G: history, dishes, and message
+  alt the customer only asks
+    G-->>A: answer
+  else the customer wants an action
+    G-->>A: function call, for example add_to_cart
+    A->>D: update cart or create order
+    A->>G: function result
+    G-->>A: answer
+  end
+  A-->>C: reply
 ```
+
+## Example
+
+![Example conversation traced through retrieval and function calling](docs/images/example-conversation.svg)
 
 ## Main decisions
 

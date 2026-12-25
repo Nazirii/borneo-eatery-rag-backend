@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17">
+<rect width="1000" height="500" fill="#111110"/>
+<text x="40" y="56" fill="#8a877f" font-weight="400" text-anchor="start" xml:space="preserve">customer</text>
+<text x="240" y="56" fill="#e8e6e1" font-weight="700" text-anchor="start" xml:space="preserve">"Something spicy, two please. The catfish one."</text>
+<line x1="40" y1="90" x2="960" y2="90" stroke="#2e2d2a"/>
+<text x="40" y="130" fill="#8a877f" font-weight="400" text-anchor="start" xml:space="preserve">pgvector</text>
+<text x="240" y="130" fill="#8a877f" font-weight="400" text-anchor="start" xml:space="preserve">closest dishes on the menu</text>
+<text x="240" y="166" fill="#e8e6e1" font-weight="400" text-anchor="start" xml:space="preserve">Pecel Lele</text>
+<text x="520" y="166" fill="#e8e6e1" font-weight="400" text-anchor="end" xml:space="preserve">Rp 22,000</text>
+<text x="560" y="166" fill="#8a877f" font-weight="400" text-anchor="start" xml:space="preserve">hot</text>
+<text x="240" y="196" fill="#e8e6e1" font-weight="400" text-anchor="start" xml:space="preserve">Ayam Penyet</text>
+<text x="520" y="196" fill="#e8e6e1" font-weight="400" text-anchor="end" xml:space="preserve">Rp 35,000</text>
+<text x="560" y="196" fill="#8a877f" font-weight="400" text-anchor="start" xml:space="preserve">hot</text>
+<text x="240" y="226" fill="#e8e6e1" font-weight="400" text-anchor="start" xml:space="preserve">Ikan Bakar</text>
+<text x="520" y="226" fill="#e8e6e1" font-weight="400" text-anchor="end" xml:space="preserve">Rp 48,000</text>
+<text x="560" y="226" fill="#8a877f" font-weight="400" text-anchor="start" xml:space="preserve">hot</text>
+<line x1="40" y1="256" x2="960" y2="256" stroke="#2e2d2a"/>
+<text x="40" y="298" fill="#8a877f" font-weight="400" text-anchor="start" xml:space="preserve">gemini</text>
+<text x="240" y="298" fill="#e9a23b" font-weight="700" text-anchor="start" xml:space="preserve">add_to_cart</text>
+<text x="362" y="298" fill="#e8e6e1" font-weight="400" text-anchor="start" xml:space="preserve">(menu_id of Pecel Lele, quantity: 2)</text>
+<text x="40" y="340" fill="#8a877f" font-weight="400" text-anchor="start" xml:space="preserve">laravel</text>
+<text x="240" y="340" fill="#e8e6e1" font-weight="400" text-anchor="start" xml:space="preserve">saves the cart row, returns success</text>
+<line x1="40" y1="374" x2="960" y2="374" stroke="#2e2d2a"/>
+<text x="40" y="416" fill="#8a877f" font-weight="400" text-anchor="start" xml:space="preserve">reply</text>
+<text x="240" y="416" fill="#e8e6e1" font-weight="700" text-anchor="start" xml:space="preserve">"Added 2 Pecel Lele, Rp 44,000 before tax.</text>
+<text x="250" y="442" fill="#e8e6e1" font-weight="700" text-anchor="start" xml:space="preserve">Anything to drink?"</text>
+<text x="960" y="480" fill="#8a877f" font-weight="400" text-anchor="end" xml:space="preserve">example conversation</text>
+</svg>
